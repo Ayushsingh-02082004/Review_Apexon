@@ -1,0 +1,5 @@
+target_id,target_name,country,destruction_score,mission_count
+T001,Berlin,Germany,95,247
+T002,Hamburg,Germany,89,190
+T003,Dresden,Germany,92,175
+T004,Tokyo,Japan,98,310

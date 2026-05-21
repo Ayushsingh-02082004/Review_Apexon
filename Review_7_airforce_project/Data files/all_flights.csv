@@ -1,0 +1,4 @@
+flight_id,altitude_variance,engine_rpm_std,max_rpm,temperature,anomaly_flag
+F001,120,210,4800,72,0
+F002,150,260,5100,75,1
+F003,240,420,6800,91,1

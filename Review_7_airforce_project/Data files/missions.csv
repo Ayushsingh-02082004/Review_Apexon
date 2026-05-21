@@ -1,0 +1,6 @@
+mission_id,date,country,aircraft_type,bombs_dropped,tonnage,theater,target_id
+M001,1944-01-15,USA,B-17,120,45.5,Europe,T001
+M002,1944-02-10,USA,B-24,140,52.0,Europe,T002
+M003,1944-03-12,UK,Lancaster,110,40.0,Europe,T003
+M004,1944-04-18,USA,B-29,180,70.5,Pacific,T004
+M005,1944-05-25,USA,B-17,130,48.0,Europe,T001

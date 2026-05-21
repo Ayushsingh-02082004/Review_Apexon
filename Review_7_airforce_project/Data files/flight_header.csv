@@ -1,0 +1,4 @@
+flight_id,tail_number,squadron,pilot,duration_hours,departure_base,arrival_base
+F001,Tail#1001,Squadron Alpha,John Carter,2.1,Andersen AFB,Kadena
+F002,Tail#1002,Squadron Bravo,Mark Lewis,1.9,Kadena,Osan
+F003,Tail#1234,Squadron Delta,Chris Evans,3.2,Kadena,Guam

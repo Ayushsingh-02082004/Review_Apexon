@@ -1,0 +1,4 @@
+mission_id,aircraft_type,target,success_rate,loss_percent,base
+W001,B-29,Tokyo,87.2,12,Guam
+W002,B-17,Berlin,81.5,18,London
+W003,Lancaster,Dresden,79.3,20,Manchester

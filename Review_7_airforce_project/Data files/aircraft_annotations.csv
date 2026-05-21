@@ -1,0 +1,9 @@
+image_id,aircraft_type,xmin,ymin,xmax,ymax,confidence,theater
+img001.jpg,F-16,34,45,180,120,0.96,Europe
+img002.jpg,F-16C,60,80,210,170,0.93,Pacific
+img003.jpg,MiG-29,25,40,170,110,0.89,Europe
+img004.jpg,Apache Helicopter,100,120,250,240,0.95,MiddleEast
+img005.jpg,F-18,40,50,190,140,0.91,Pacific
+img006.jpg,F-16,70,85,220,165,0.97,Europe
+img007.jpg,Black Hawk,30,60,170,180,0.88,MiddleEast
+img008.jpg,B-2 Bomber,50,90,280,200,0.94,Pacific

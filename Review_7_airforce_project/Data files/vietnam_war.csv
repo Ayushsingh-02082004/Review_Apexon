@@ -1,0 +1,3 @@
+mission_id,aircraft_type,target,success_rate,loss_percent,base
+V001,F-4 Phantom,Hanoi,69.2,30,DaNang
+V002,B-52,Haiphong,88.0,10,Guam
